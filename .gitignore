@@ -1,0 +1,40 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime uploads and local DBs
+uploads/
+!uploads/.gitkeep
+skilllink.db
+skilllink_backup.dump
+
+# Dev / helper scripts (do not include in production image)
+.scripts/
+
+# ML model artifacts
+app/ml/final_skill_extractor_model_cpu/
+
+# Logs
+*.log
+
+# Tests / build outputs
+tests/
+__pycache__/
+.pytest_cache/
+dist/
+build/
+
+
